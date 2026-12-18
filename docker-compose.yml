@@ -16,6 +16,30 @@ services:
       - .:/project
     working_dir: /project
     entrypoint: ["sh", "pipelines/ingestion/nex/init.sh"]
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    hostname: namenode
+    environment:
+      CLUSTER_NAME: nasa
+      CORE_CONF_fs_defaultFS: hdfs://namenode:9000
+      HDFS_CONF_dfs_replication: 1
+      HDFS_CONF_dfs_permissions_enabled: "false"
+      HDFS_CONF_dfs_webhdfs_enabled: "true"
+    ports: ["127.0.0.1:9871:9870"]
+    volumes:
+      - metadata:/hadoop/dfs/name
+      - ./data:/entree:ro
+      - ./infrastructure/hadoop/import.sh:/import.sh:ro
+      - ./pipelines/ingestion/nex/files.txt:/files.txt:ro
+      - ./pipelines/ingestion/nex/pr.txt:/pr.txt:ro
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    hostname: datanode
+    environment:
+      CORE_CONF_fs_defaultFS: hdfs://namenode:9000
+      SERVICE_PRECONDITION: namenode:9870
+      HDFS_CONF_dfs_webhdfs_enabled: "true"
+    volumes: ["blocs:/hadoop/dfs/data"]
   master:
     <<: *spark
     build: ./infrastructure/spark
@@ -26,3 +50,6 @@ services:
     <<: *spark
     depends_on: [master]
     command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://master:7077", "--cores", "2", "--memory", "2g", "--work-dir", "/tmp/spark-work"]
+volumes:
+  metadata:
+  blocs:
