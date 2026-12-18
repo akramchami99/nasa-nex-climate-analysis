@@ -1,0 +1,9 @@
+code,pays,annees,debut_sec,part_sec,ratio_sec,ans_sec,debut_chaud,part_chaud,ratio_chaud,ans_chaud
+AUS,Australie,10,7,31.813,1.385,9,12,13.546,0.478,0
+BRA,Brésil,10,7,60.673,4.581,10,8,71.003,7.271,10
+CAF,République centrafricaine,10,12,85.873,18.532,10,1,53.377,3.491,10
+GHA,Ghana,10,11,85.571,17.612,10,2,13.79,0.495,0
+GIN,Guinée,7,12,56.117,3.768,7,2,46.849,2.636,7
+NGA,Nigeria,10,12,84.003,16.01,10,2,22.908,0.919,5
+SSD,Soudan du Sud,10,12,74.16,8.75,10,2,17.821,0.671,0
+TCD,Tchad,10,12,62.153,5.007,10,4,2.105,0.065,0

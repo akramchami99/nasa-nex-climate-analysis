@@ -1,0 +1,163 @@
+code,pays,temperature_deficit,temperature_pluie,n
+AFG,Afghanistan,0.2338,-0.3349,118
+AGO,Angola,0.5141,-0.4753,118
+ALB,Albanie,0.0031,-0.064,118
+ARE,Émirats arabes unis,-0.0894,-0.0103,118
+ARG,Argentine,0.2969,-0.2544,118
+ARM,Arménie,0.3333,-0.3341,118
+AUS,Australie,0.7631,-0.7528,118
+AUT,Autriche,0.1757,-0.1403,118
+AZE,Azerbaïdjan,0.1536,-0.214,118
+BDI,Burundi,0.5559,-0.5574,118
+BEL,Belgique,0.0059,-0.0328,118
+BEN,Bénin,0.2127,-0.2732,118
+BFA,Burkina Faso,0.0978,-0.1905,118
+BGD,Bangladesh,0.4037,-0.4976,118
+BGR,Bulgarie,0.0845,-0.3212,118
+BHS,Bahamas,0.2054,-0.1683,118
+BIH,Bosnie-Herzégovine,0.1316,-0.2377,118
+BLR,Biélorussie,0.251,-0.146,118
+BLZ,Belize,0.5229,-0.4304,118
+BOL,Bolivie,0.3677,-0.3931,118
+BRA,Brésil,0.542,-0.5711,118
+BTN,Bhoutan,-0.0318,-0.0569,118
+BWA,Botswana,0.5162,-0.7355,118
+CAF,République centrafricaine,0.1995,-0.2195,118
+CAN,Canada,0.071,-0.0346,118
+CHE,Suisse,0.1319,-0.1832,118
+CHL,Chili,0.0039,-0.0299,118
+CHN,République populaire de Chine,-0.0043,0.0409,118
+CIV,Côte d'Ivoire,0.2938,-0.3072,118
+CMR,Cameroun,0.0973,-0.1232,118
+COD,République démocratique du Congo,0.2463,-0.3605,118
+COG,République du Congo,0.1833,-0.2059,118
+COL,Colombie,0.4054,-0.3704,118
+CRI,Costa Rica,0.4236,-0.3716,118
+CUB,Cuba,0.3673,-0.408,118
+CZE,Tchéquie,0.1687,-0.2148,118
+DEU,Allemagne,0.0479,-0.1147,118
+DJI,Djibouti,-0.0508,-0.0853,118
+DNK,Danemark,0.1891,-0.1315,118
+DOM,République dominicaine,0.4661,-0.4476,118
+DZA,Algérie,0.0553,0.0345,118
+ECU,Équateur,0.0757,-0.0802,118
+EGY,Égypte,0.0232,0.015,118
+ERI,Érythrée,0.2556,-0.4028,118
+ESH,Sahara occidental,0.0403,-0.0228,118
+ESP,Espagne,0.2279,-0.2065,118
+EST,Estonie,0.0392,0.2242,118
+ETH,Éthiopie,0.3365,-0.526,118
+FIN,Finlande,0.0378,0.1902,118
+FJI,Fidji,-0.1937,0.1866,118
+FLK,îles Malouines,0.263,-0.2705,118
+FRA,France,-0.0548,0.0004,118
+GAB,Gabon,0.0811,-0.1614,118
+GBR,Royaume-Uni,0.0608,-0.0446,118
+GEO,Géorgie,0.1035,-0.0828,118
+GHA,Ghana,0.2416,-0.311,118
+GIN,Guinée,0.3096,-0.2529,118
+GNB,Guinée-Bissau,0.1216,-0.1047,118
+GNQ,Guinée équatoriale,0.1119,-0.222,118
+GRC,Grèce,-0.1274,-0.1255,118
+GRL,Groenland,-0.2978,0.3385,118
+GTM,Guatemala,0.4463,-0.468,118
+GUY,Guyana,0.6327,-0.5676,118
+HND,Honduras,0.4502,-0.42,118
+HRV,Croatie,0.0967,-0.145,118
+HTI,Haïti,0.4312,-0.4399,118
+HUN,Hongrie,0.2006,-0.2422,118
+IDN,Indonésie,-0.0145,-0.0491,118
+IND,Inde,0.4465,-0.4728,118
+IRL,Irlande,0.0836,0.0157,118
+IRN,Iran,0.1251,-0.2377,118
+IRQ,Irak,0.0301,-0.138,118
+ISL,Islande,-0.0189,0.1684,118
+ISR,Israël,0.2986,-0.4505,118
+ITA,Italie,0.2548,-0.2555,118
+JOR,Jordanie,0.132,-0.2732,118
+JPN,Japon,-0.0689,0.0706,118
+KAZ,Kazakhstan,0.0052,-0.0737,118
+KEN,Kenya,0.5018,-0.6999,118
+KGZ,Kirghizistan,0.0764,-0.2943,118
+KHM,Cambodge,0.4377,-0.3683,118
+KOR,Corée du Sud,-0.109,0.0795,118
+KWT,Koweït,0.0186,-0.0989,118
+LAO,Laos,0.176,-0.2034,118
+LBR,Liberia,0.1702,-0.155,118
+LBY,Libye,0.3483,-0.265,118
+LKA,Sri Lanka,0.4294,-0.5664,118
+LSO,Lesotho,0.5149,-0.5428,118
+LTU,Lituanie,0.0613,-0.0112,118
+LVA,Lettonie,-0.0094,0.1856,118
+MAR,Maroc,0.2156,-0.2083,118
+MDA,Moldavie,0.1828,-0.2475,118
+MDG,Madagascar,0.4787,-0.4715,118
+MEX,Mexique,0.5549,-0.5691,118
+MKD,Macédoine du Nord,0.0546,-0.2075,118
+MLI,Mali,0.0417,-0.0179,118
+MMR,Birmanie,0.3474,-0.3938,118
+MNE,Monténégro,0.0488,-0.111,118
+MNG,Mongolie,0.1125,-0.241,118
+MOZ,Mozambique,0.5307,-0.5437,118
+MRT,Mauritanie,0.0166,-0.0289,118
+MWI,Malawi,0.5224,-0.5675,118
+MYS,Malaisie,0.3413,-0.4616,118
+NAM,Namibie,0.5627,-0.6363,118
+NCL,Nouvelle-Calédonie,0.0337,0.0346,118
+NER,Niger,0.0541,0.0265,118
+NGA,Nigeria,0.1335,-0.2241,118
+NIC,Nicaragua,0.4587,-0.4119,118
+NLD,Pays-Bas,0.0431,-0.0399,118
+NOR,Norvège,-0.2049,0.3319,118
+NPL,Népal,0.3952,-0.3862,118
+NZL,Nouvelle-Zélande,0.0281,0.0707,118
+OMN,Oman,-0.0924,-0.0804,118
+PAK,Pakistan,0.35,-0.4771,118
+PAN,Panama,0.391,-0.3533,118
+PER,Pérou,0.3626,-0.3604,118
+PHL,Philippines,0.1724,-0.0143,118
+PNG,Papouasie-Nouvelle-Guinée,0.2287,-0.2229,118
+POL,Pologne,0.2293,-0.2738,118
+PRK,Corée du Nord,-0.066,-0.0397,118
+PRT,Portugal,0.1175,-0.1325,118
+PRY,Paraguay,0.2352,-0.1867,118
+ROU,Roumanie,0.1683,-0.2943,118
+RUS,Russie,-0.4268,0.5248,118
+RWA,Rwanda,0.5549,-0.589,118
+SAU,Arabie saoudite,-0.1605,0.0838,118
+SDN,Soudan,0.1627,-0.1049,118
+SEN,Sénégal,0.1127,-0.06,118
+SLB,Îles Salomon,-0.0446,0.089,118
+SLE,Sierra Leone,0.258,-0.2851,118
+SLV,Salvador,0.4186,-0.5326,118
+SOL,Somaliland,0.1382,-0.3552,118
+SOM,Somalie,0.2589,-0.4654,118
+SRB,Serbie,0.133,-0.3042,118
+SSD,Soudan du Sud,0.4225,-0.4498,118
+SUR,Suriname,0.6384,-0.615,118
+SVK,Slovaquie,0.1903,-0.2049,118
+SVN,Slovénie,0.0513,-0.0844,118
+SWE,Suède,0.1262,0.0262,118
+SWZ,Eswatini,0.2229,-0.35,118
+SYR,Syrie,0.163,-0.3567,118
+TCD,Tchad,0.0424,-0.0067,118
+TGO,Togo,0.2149,-0.3101,118
+THA,Thaïlande,0.2458,-0.3101,118
+TJK,Tadjikistan,0.316,-0.3112,118
+TKM,Turkménistan,0.0923,-0.1444,118
+TLS,Timor oriental,0.1236,-0.1546,118
+TUN,Tunisie,0.4071,-0.3737,118
+TUR,Turquie,-0.008,-0.1919,118
+TWN,Taïwan,0.0196,-0.0338,118
+TZA,Tanzanie,0.6679,-0.7216,118
+UGA,Ouganda,0.5857,-0.6872,118
+UKR,Ukraine,0.248,-0.2351,118
+URY,Uruguay,0.4639,-0.2163,118
+USA,États-Unis,0.4227,-0.2525,118
+UZB,Ouzbékistan,0.0214,-0.0964,118
+VEN,Venezuela,0.4922,-0.453,118
+VNM,Viêt Nam,0.3318,-0.2612,118
+YEM,Yémen,-0.1,-0.104,118
+ZAF,Afrique du Sud,0.5508,-0.614,118
+ZMB,Zambie,0.614,-0.6564,118
+ZWE,Zimbabwe,0.4976,-0.5538,118

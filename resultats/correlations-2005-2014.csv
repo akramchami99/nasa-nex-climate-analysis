@@ -1,0 +1,4 @@
+n,pearson_tmax_c,spearman_tmax_c,pearson_chaud_pct,spearman_chaud_pct,comparaison
+240,0.2611,0.2143,0.2429,0.1589,densite
+240,0.128,0.1806,0.0543,0.0449,densite_centree
+236,0.4601,0.4694,0.4128,0.5896,frp
