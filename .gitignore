@@ -1,6 +1,8 @@
 /data/*
 !/data/.gitkeep
+/nasa.zip
 *.part
+/resultats/direct*.csv
 __pycache__/
 .venv/
 .env

@@ -1,0 +1,28 @@
+x-spark: &spark
+  image: nasa-spark:3.5.1
+  pull_policy: never
+  volumes:
+    - ./pipelines:/projet/pipelines:ro
+    - ./data/firms:/projet/firms
+    - ./pipelines/ingestion/nex/empreintes.sha256:/projet/empreintes.sha256:ro
+    - ./pipelines/ingestion/nex/files.txt:/projet/files.txt:ro
+    - ./resultats:/projet/resultats
+
+services:
+  download:
+    profiles: [outils]
+    image: curlimages/curl:8.12.1
+    volumes:
+      - .:/project
+    working_dir: /project
+    entrypoint: ["sh", "pipelines/ingestion/nex/init.sh"]
+  master:
+    <<: *spark
+    build: ./infrastructure/spark
+    hostname: master
+    ports: ["127.0.0.1:8081:8080", "127.0.0.1:4040:4040"]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master", "--host", "master"]
+  worker:
+    <<: *spark
+    depends_on: [master]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://master:7077", "--cores", "2", "--memory", "2g", "--work-dir", "/tmp/spark-work"]
