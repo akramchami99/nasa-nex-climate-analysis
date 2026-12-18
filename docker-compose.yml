@@ -9,6 +9,47 @@ x-spark: &spark
     - ./resultats:/projet/resultats
 
 services:
+  kafka:
+    profiles: [flux]
+    image: apache/kafka:3.9.1
+    hostname: kafka
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    volumes: ["journal:/var/lib/kafka/data"]
+    healthcheck:
+      test: ["CMD", "/opt/kafka/bin/kafka-topics.sh", "--bootstrap-server", "kafka:9092", "--list"]
+      interval: 15s
+      timeout: 10s
+      retries: 8
+  producteur:
+    profiles: [flux]
+    build: ./pipelines/streaming/producer
+    depends_on:
+      kafka:
+        condition: service_healthy
+    volumes: ["./pipelines/streaming/producer:/app:ro"]
+    working_dir: /app
+    entrypoint: ["python", "-u", "producteur.py"]
+  streaming:
+    <<: *spark
+    profiles: [flux]
+    depends_on:
+      kafka:
+        condition: service_healthy
+      worker:
+        condition: service_started
+    hostname: streaming
+    ports: ["127.0.0.1:4041:4040"]
+    command: ["sh", "/projet/pipelines/streaming/consumer/flux.sh"]
   download:
     profiles: [outils]
     image: curlimages/curl:8.12.1
@@ -51,5 +92,6 @@ services:
     depends_on: [master]
     command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://master:7077", "--cores", "2", "--memory", "2g", "--work-dir", "/tmp/spark-work"]
 volumes:
+  journal:
   metadata:
   blocs:
