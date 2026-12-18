@@ -50,6 +50,16 @@ services:
     hostname: streaming
     ports: ["127.0.0.1:4041:4040"]
     command: ["sh", "/projet/pipelines/streaming/consumer/flux.sh"]
+  dashboard:
+    profiles: [web]
+    image: nasa-dashboard:1
+    build:
+      context: ./dashboard
+      dockerfile: Dockerfile
+    volumes:
+      - ./dashboard:/app/dashboard:ro
+      - ./resultats:/app/resultats:ro
+    ports: ["127.0.0.1:8501:8501"]
   download:
     profiles: [outils]
     image: curlimages/curl:8.12.1
